@@ -1,0 +1,96 @@
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+/* MODELO */
+
+.header-modelo {
+    display: flex;
+    background-color: orange;
+    padding: 20px;
+}
+
+.nav-modelo {
+    background-color: blue;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.contenedor-modelo {
+    display: flex;
+}
+
+.section-modelo {
+    width: 70%;
+    background-color: orange;
+    padding: 40px;
+}
+
+.aside-modelo {
+    width: 30%;
+    background-color: yellow;
+    padding: 40px;
+}
+
+.footer-modelo {
+    background-color: blue;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* BAILE */
+
+header {
+    background-color: #880e4f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background-color: #ad1457;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    flex: 1;
+    text-align: center;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.contenedor {
+    display: flex;
+}
+
+section {
+    width: 70%;
+    padding: 20px;
+}
+
+aside {
+    width: 30%;
+    background-color: pink;
+    padding: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+}
